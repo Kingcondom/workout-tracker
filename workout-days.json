@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T11:17:02.931210+00:00",
+  "generatedAt": "2026-11-22T10:52:34.729544+00:00",
   "keywords": [
     "upper",
     "push",
@@ -76,158 +76,17 @@
   ],
   "schedule": [
     {
-      "date": "2026-11-12",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "10:30",
-          "end": "12:00"
-        },
-        {
-          "emoji": "📚",
-          "label": "เรียน",
-          "start": "10:33",
-          "end": "11:15"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "17:00",
-          "end": "17:40"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "20:30",
-          "end": "21:00"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "21:10",
-          "end": "21:35"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "items": [
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "16:00",
-          "end": "17:45"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "17:45",
-          "end": "19:05"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "19:05",
-          "end": "19:30"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "20:00",
-          "end": "20:25"
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "20:25",
-          "end": "20:45"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "09:00",
-          "end": "10:00"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "10:00",
-          "end": "11:35"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "13:00",
-          "end": "16:40"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "16:40",
-          "end": "17:30"
-        }
-      ]
-    },
-    {
       "date": "2026-11-15",
       "items": [
         {
-          "emoji": "📝",
-          "label": "สอบ",
+          "emoji": "📌",
+          "label": "อื่นๆ",
           "start": null,
           "end": null
         },
         {
-          "emoji": "📌",
-          "label": "อื่นๆ",
+          "emoji": "📝",
+          "label": "สอบ",
           "start": null,
           "end": null
         },
@@ -249,12 +108,6 @@
       "date": "2026-11-16",
       "items": [
         {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": null,
-          "end": null
-        },
-        {
           "emoji": "📌",
           "label": "อื่นๆ",
           "start": null,
@@ -263,6 +116,12 @@
         {
           "emoji": "🏥",
           "label": "วอร์ด",
+          "start": null,
+          "end": null
+        },
+        {
+          "emoji": "📝",
+          "label": "สอบ",
           "start": null,
           "end": null
         },
@@ -435,16 +294,27 @@
           "end": null
         },
         {
-          "emoji": "📚",
-          "label": "เรียน",
-          "start": null,
-          "end": null
-        },
-        {
           "emoji": "🏥",
           "label": "วอร์ด",
           "start": null,
           "end": null
+        },
+        {
+          "emoji": "📚",
+          "label": "เรียน",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "18:15",
+          "end": "19:15"
         }
       ]
     }
