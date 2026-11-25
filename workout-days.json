@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-22T10:52:34.729544+00:00",
+  "generatedAt": "2026-11-25T12:17:14.517313+00:00",
   "keywords": [
     "upper",
     "push",
@@ -68,6 +68,12 @@
       ]
     },
     {
+      "date": "2026-11-25",
+      "titles": [
+        "🏋️ Upper (Shoulders/Back/Chest/Arms)"
+      ]
+    },
+    {
       "date": "2027-01-04",
       "titles": [
         "🏁 Phase 3 เริ่ม: Final Push"
@@ -76,122 +82,17 @@
   ],
   "schedule": [
     {
-      "date": "2026-11-15",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "09:00",
-          "end": "11:30"
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "20:30",
-          "end": "20:50"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📚",
-          "label": "เรียน",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "16:00",
-          "end": "17:05"
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": "17:10",
-          "end": "18:25"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "18:00",
-          "end": "18:20"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "21:00",
-          "end": "21:10"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📝",
-          "label": "สอบ",
-          "start": "08:30",
-          "end": "16:30"
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "16:30",
-          "end": "22:30"
-        }
-      ]
-    },
-    {
       "date": "2026-11-18",
       "items": [
         {
-          "emoji": "📌",
-          "label": "อื่นๆ",
+          "emoji": "📝",
+          "label": "สอบ",
           "start": null,
           "end": null
         },
         {
-          "emoji": "📝",
-          "label": "สอบ",
+          "emoji": "📌",
+          "label": "อื่นๆ",
           "start": null,
           "end": null
         },
@@ -288,14 +189,14 @@
       "date": "2026-11-22",
       "items": [
         {
-          "emoji": "📌",
-          "label": "อื่นๆ",
+          "emoji": "🏥",
+          "label": "วอร์ด",
           "start": null,
           "end": null
         },
         {
-          "emoji": "🏥",
-          "label": "วอร์ด",
+          "emoji": "📌",
+          "label": "อื่นๆ",
           "start": null,
           "end": null
         },
@@ -308,6 +209,41 @@
       ]
     },
     {
+      "date": "2026-11-25",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": null,
+          "end": null
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "16:00",
+          "end": "17:40"
+        },
+        {
+          "emoji": "🏥",
+          "label": "วอร์ด",
+          "start": "18:00",
+          "end": "18:55"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "18:55",
+          "end": "19:15"
+        },
+        {
+          "emoji": "🏋️",
+          "label": "ออกกำลังกาย",
+          "start": "19:30",
+          "end": "21:00"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "items": [
         {
@@ -315,6 +251,17 @@
           "label": "อื่นๆ",
           "start": "18:15",
           "end": "19:15"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": null,
+          "end": null
         }
       ]
     }
