@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:27:53.282816+00:00",
+  "generatedAt": "2026-12-01T20:37:32.596495+00:00",
   "keywords": [
     "upper",
     "push",
@@ -81,52 +81,6 @@
     }
   ],
   "schedule": [
-    {
-      "date": "2026-11-21",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "20:30",
-          "end": "20:50"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "items": [
-        {
-          "emoji": "📚",
-          "label": "เรียน",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": null,
-          "end": null
-        }
-      ]
-    },
     {
       "date": "2026-11-25",
       "items": [
@@ -262,12 +216,6 @@
         {
           "emoji": "📌",
           "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
           "start": "09:00",
           "end": "10:30"
         },
@@ -304,6 +252,17 @@
       ]
     },
     {
+      "date": "2026-12-01",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": null,
+          "end": null
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "items": [
         {
@@ -322,6 +281,17 @@
           "label": "อื่นๆ",
           "start": null,
           "end": null
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "17:00",
+          "end": "18:00"
         }
       ]
     }
