@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:45:21.905735+00:00",
+  "generatedAt": "2026-12-07T12:51:51.199969+00:00",
   "keywords": [
     "upper",
     "push",
@@ -68,15 +68,15 @@
       ]
     },
     {
-      "date": "2026-11-25",
-      "titles": [
-        "🏋️ Upper (Shoulders/Back/Chest/Arms)"
-      ]
-    },
-    {
       "date": "2026-12-09",
       "titles": [
         "👂 ENT · Upper Airway Obstruction (อ.กัลยาณี)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "titles": [
+        "🏋️ Push (Chest/Shoulders/Triceps)"
       ]
     },
     {
@@ -93,100 +93,6 @@
     }
   ],
   "schedule": [
-    {
-      "date": "2026-11-27",
-      "items": [
-        {
-          "emoji": "📚",
-          "label": "เรียน",
-          "start": null,
-          "end": null
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "09:00",
-          "end": "10:55"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "11:10",
-          "end": "11:35"
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "14:00",
-          "end": "14:15"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "14:15",
-          "end": "15:20"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "15:35",
-          "end": "16:15"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "17:00",
-          "end": "18:35"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "18:50",
-          "end": "20:05"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "09:00",
-          "end": "10:30"
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "10:45",
-          "end": "12:10"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "14:00",
-          "end": "15:00"
-        },
-        {
-          "emoji": "🏥",
-          "label": "วอร์ด",
-          "start": "15:15",
-          "end": "15:30"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "15:45",
-          "end": "16:25"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": "17:00",
-          "end": "18:45"
-        }
-      ]
-    },
     {
       "date": "2026-12-03",
       "items": [
@@ -205,17 +111,6 @@
       ]
     },
     {
-      "date": "2026-12-04",
-      "items": [
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
-          "start": null,
-          "end": null
-        }
-      ]
-    },
-    {
       "date": "2026-12-07",
       "items": [
         {
@@ -223,6 +118,12 @@
           "label": "อื่นๆ",
           "start": null,
           "end": null
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "17:00",
+          "end": "17:45"
         }
       ]
     },
@@ -234,6 +135,12 @@
           "label": "อื่นๆ",
           "start": null,
           "end": null
+        },
+        {
+          "emoji": "📚",
+          "label": "เรียน",
+          "start": "06:00",
+          "end": "07:00"
         },
         {
           "emoji": "📌",
@@ -467,6 +374,35 @@
           "label": "วอร์ด",
           "start": "10:00",
           "end": "10:30"
+        },
+        {
+          "emoji": "🏋️",
+          "label": "ออกกำลังกาย",
+          "start": "17:00",
+          "end": "17:45"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": null,
+          "end": null
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "08:00",
+          "end": "09:30"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "09:30",
+          "end": "11:00"
         }
       ]
     }
