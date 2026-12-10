@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:51:51.199969+00:00",
+  "generatedAt": "2026-12-10T17:50:47.579737+00:00",
   "keywords": [
     "upper",
     "push",
@@ -68,9 +68,16 @@
       ]
     },
     {
+      "date": "2026-12-08",
+      "titles": [
+        "📘 เรียน: บรรยาย 8 ธ.ค. บ่าย — Emergency in ENT · Foreign body · Trauma · Upper airway"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "titles": [
-        "👂 ENT · Upper Airway Obstruction (อ.กัลยาณี)"
+        "👂 ENT · Upper Airway Obstruction (อ.กัลยาณี)",
+        "📘 เรียน: บรรยาย 9 ธ.ค. เช้า (3) — Upper Airway Obstruction · Stridor · Croup vs Epiglottitis · Surgical airway"
       ]
     },
     {
@@ -131,6 +138,12 @@
       "date": "2026-12-08",
       "items": [
         {
+          "emoji": "📚",
+          "label": "เรียน",
+          "start": null,
+          "end": null
+        },
+        {
           "emoji": "📌",
           "label": "อื่นๆ",
           "start": null,
@@ -163,12 +176,6 @@
         {
           "emoji": "📌",
           "label": "อื่นๆ",
-          "start": "11:00",
-          "end": "12:00"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
           "start": "13:00",
           "end": "14:00"
         },
@@ -177,12 +184,24 @@
           "label": "อื่นๆ",
           "start": "14:00",
           "end": "15:00"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "15:00",
+          "end": "16:00"
         }
       ]
     },
     {
       "date": "2026-12-09",
       "items": [
+        {
+          "emoji": "📚",
+          "label": "เรียน",
+          "start": null,
+          "end": null
+        },
         {
           "emoji": "📌",
           "label": "อื่นๆ",
@@ -206,6 +225,17 @@
           "label": "อื่นๆ",
           "start": "13:00",
           "end": "14:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": null,
+          "end": null
         }
       ]
     },
@@ -244,12 +274,6 @@
         {
           "emoji": "📌",
           "label": "อื่นๆ",
-          "start": "08:00",
-          "end": "09:00"
-        },
-        {
-          "emoji": "📌",
-          "label": "อื่นๆ",
           "start": "09:00",
           "end": "10:00"
         },
@@ -260,10 +284,16 @@
           "end": "11:00"
         },
         {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "11:00",
+          "end": "12:00"
+        },
+        {
           "emoji": "📝",
           "label": "สอบ",
-          "start": "13:00",
-          "end": "14:00"
+          "start": "14:00",
+          "end": "15:00"
         },
         {
           "emoji": "📝",
@@ -403,6 +433,81 @@
           "label": "อื่นๆ",
           "start": "09:30",
           "end": "11:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "08:00",
+          "end": "09:30"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "09:30",
+          "end": "11:00"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "13:00",
+          "end": "14:30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "08:00",
+          "end": "09:30"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "09:30",
+          "end": "11:00"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "13:00",
+          "end": "14:30"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "14:30",
+          "end": "16:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": null,
+          "end": null
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "09:00",
+          "end": "12:00"
+        },
+        {
+          "emoji": "📌",
+          "label": "อื่นๆ",
+          "start": "13:00",
+          "end": "16:00"
         }
       ]
     }
